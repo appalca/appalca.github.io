@@ -1,0 +1,1642 @@
+apparun.impact_methods
+======================
+
+.. py:module:: apparun.impact_methods
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   apparun.impact_methods.MethodFullName
+   apparun.impact_methods.MethodShortName
+   apparun.impact_methods.MethodUniqueScore
+
+
+Module Contents
+---------------
+
+.. py:class:: MethodFullName
+
+   Bases: :py:obj:`str`, :py:obj:`aenum.Enum`
+
+
+   Enumeration of impact methods supported by Brightway.
+   So far, only some ReCiPe methods, and all EF v3.0 impact methods are supported.
+
+   Initialize self.  See help(type(self)) for accurate signature.
+
+
+   .. py:method:: to_short_name() -> MethodShortName
+
+      Convert a full impact name (as specified in Brightway) to its shorter version.
+      :return: short name version of full impact name.
+
+
+
+   .. py:attribute:: EFV31_ACIDIFICATION
+      :value: "('EF v3.1', 'acidification', 'accumulated exceedance (AE)')"
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE
+      :value: "('EF v3.1', 'climate change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_BIOGENIC
+      :value: "('EF v3.1', 'climate change: biogenic', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_FOSSIL
+      :value: "('EF v3.1', 'climate change: fossil', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_LAND_USE
+      :value: "('EF v3.1', 'climate change: land use and land use change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER
+      :value: "('EF v3.1', 'ecotoxicity: freshwater', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER_INORGANICS
+      :value: "('EF v3.1', 'ecotoxicity: freshwater, inorganics', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER_ORGANICS
+      :value: "('EF v3.1', 'ecotoxicity: freshwater, organics', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV31_ENERGY_RESOURCES
+      :value: "('EF v3.1', 'energy resources: non-renewable', 'abiotic depletion potential (ADP): fossil fuels')"
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_FRESHWATER
+      :value: "('EF v3.1', 'eutrophication: freshwater', 'fraction of nutrients reaching freshwater end...
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_MARINE
+      :value: "('EF v3.1', 'eutrophication: marine', 'fraction of nutrients reaching marine end compartment (N)')"
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_TERRESTRIAL
+      :value: "('EF v3.1', 'eutrophication: terrestrial', 'accumulated exceedance (AE)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC
+      :value: "('EF v3.1', 'human toxicity: carcinogenic', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC_INORGANICS
+      :value: "('EF v3.1', 'human toxicity: carcinogenic, inorganics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC_ORGANICS
+      :value: "('EF v3.1', 'human toxicity: carcinogenic, organics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC
+      :value: "('EF v3.1', 'human toxicity: non-carcinogenic', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC_INORGANICS
+      :value: "('EF v3.1', 'human toxicity: non-carcinogenic, inorganics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC_ORGANICS
+      :value: "('EF v3.1', 'human toxicity: non-carcinogenic, organics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV31_IONISING_RADIATION
+      :value: "('EF v3.1', 'ionising radiation: human health', 'human exposure efficiency relative to u235')"
+
+
+
+   .. py:attribute:: EFV31_LAND_USE
+      :value: "('EF v3.1', 'land use', 'soil quality index')"
+
+
+
+   .. py:attribute:: EFV31_MATERIAL_RESOURCES
+      :value: "('EF v3.1', 'material resources: metals/minerals', 'abiotic depletion potential (ADP): elements...
+
+
+
+   .. py:attribute:: EFV31_OZONE_DEPLETION
+      :value: "('EF v3.1', 'ozone depletion', 'ozone depletion potential (ODP)')"
+
+
+
+   .. py:attribute:: EFV31_PARTICULATE_MATTER_FORMATION
+      :value: "('EF v3.1', 'particulate matter formation', 'impact on human health')"
+
+
+
+   .. py:attribute:: EFV31_PHOTOCHEMICAL_OZONE_FORMATION
+      :value: "('EF v3.1', 'photochemical oxidant formation: human health', 'tropospheric ozone concentration...
+
+
+
+   .. py:attribute:: EFV31_WATER_USE
+      :value: "('EF v3.1', 'water use', 'user deprivation potential (deprivation-weighted water consumption)')"
+
+
+
+   .. py:attribute:: EFV3_ACIDIFICATION
+      :value: "('EF v3.0', 'acidification', 'accumulated exceedance (AE)')"
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE
+      :value: "('EF v3.0', 'climate change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_BIOGENIC
+      :value: "('EF v3.0', 'climate change: biogenic', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_FOSSIL
+      :value: "('EF v3.0', 'climate change: fossil', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_LAND_USE
+      :value: "('EF v3.0', 'climate change: land use and land use change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER
+      :value: "('EF v3.0', 'ecotoxicity: freshwater', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_INORGANICS
+      :value: "('EF v3.0', 'ecotoxicity: freshwater, inorganics', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_METALS
+      :value: "('EF v3.0', 'ecotoxicity: freshwater, metals', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_ORGANICS
+      :value: "('EF v3.0', 'ecotoxicity: freshwater, organics', 'comparative toxic unit for ecosystems (CTUe)')"
+
+
+
+   .. py:attribute:: EFV3_ENERGY_RESOURCES
+      :value: "('EF v3.0', 'energy resources: non-renewable', 'abiotic depletion potential (ADP): fossil fuels')"
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_FRESHWATER
+      :value: "('EF v3.0', 'eutrophication: freshwater', 'fraction of nutrients reaching freshwater end...
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_MARINE
+      :value: "('EF v3.0', 'eutrophication: marine', 'fraction of nutrients reaching marine end compartment (N)')"
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_TERRESTRIAL
+      :value: "('EF v3.0', 'eutrophication: terrestrial', 'accumulated exceedance (AE)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC
+      :value: "('EF v3.0', 'human toxicity: carcinogenic', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_INORGANICS
+      :value: "('EF v3.0', 'human toxicity: carcinogenic, inorganics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_METALS
+      :value: "('EF v3.0', 'human toxicity: carcinogenic, metals', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_ORGANICS
+      :value: "('EF v3.0', 'human toxicity: carcinogenic, organics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC
+      :value: "('EF v3.0', 'human toxicity: non-carcinogenic', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_INORGANICS
+      :value: "('EF v3.0', 'human toxicity: non-carcinogenic, inorganics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_METALS
+      :value: "('EF v3.0', 'human toxicity: non-carcinogenic, metals', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_ORGANICS
+      :value: "('EF v3.0', 'human toxicity: non-carcinogenic, organics', 'comparative toxic unit for human (CTUh)')"
+
+
+
+   .. py:attribute:: EFV3_IONISING_RADIATION
+      :value: "('EF v3.0', 'ionising radiation: human health', 'human exposure efficiency relative to u235')"
+
+
+
+   .. py:attribute:: EFV3_LAND_USE
+      :value: "('EF v3.0', 'land use', 'soil quality index')"
+
+
+
+   .. py:attribute:: EFV3_MATERIAL_RESOURCES
+      :value: "('EF v3.0', 'material resources: metals/minerals', 'abiotic depletion potential (ADP): elements...
+
+
+
+   .. py:attribute:: EFV3_OZONE_DEPLETION
+      :value: "('EF v3.0', 'ozone depletion', 'ozone depletion potential (ODP)')"
+
+
+
+   .. py:attribute:: EFV3_PARTICULATE_MATTER_FORMATION
+      :value: "('EF v3.0', 'particulate matter formation', 'impact on human health')"
+
+
+
+   .. py:attribute:: EFV3_PHOTOCHEMICAL_OZONE_FORMATION
+      :value: "('EF v3.0', 'photochemical oxidant formation: human health', 'tropospheric ozone concentration...
+
+
+
+   .. py:attribute:: EFV3_WATER_USE
+      :value: "('EF v3.0', 'water use', 'user deprivation potential (deprivation-weighted water consumption)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: aircraft emissions', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_EXCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: biogenic (excl. CO2)', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_EXCL_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: biogenic (excl. CO2, incl. SLCFs)', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic', 'global temperature change potential (GTP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GTP50_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic', 'global temperature change potential (GTP50)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP500_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic', 'global warming potential (GWP500)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic, including SLCFs', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic, including SLCFs', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: biogenic, including SLCFs', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: direct land use change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_DIRECT_LU_CHANGE_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: direct land use change (incl. SLCFs)', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_CC_EMISSIONS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: emissions from direct land use change', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_EMISSIONS_EXCL_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: fossil emissions (excl. aircraft emissions)', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: fossil (excl. biogenic CO2, incl. SLCFs)', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil', 'global temperature change potential (GTP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GTP50_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil', 'global temperature change potential (GTP50)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP100
+      :value: "('IPCC 2021', 'climate change: fossil', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP500_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil', 'global warming potential (GWP500)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil, including SLCFs', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil, including SLCFs', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: fossil, including SLCFs', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change', 'global temperature change potential (GTP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_GTP50_EI310_INF
+      :value: "('IPCC 2021', 'climate change', 'global temperature change potential (GTP50)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP500_EI310_INF
+      :value: "('IPCC 2021', 'climate change', 'global warming potential (GWP500)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: including SLCFs', 'global temperature change potential (GTP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: including SLCFs', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: including SLCFs', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use', 'global temperature change potential (GTP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GTP50_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use', 'global temperature change potential (GTP50)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP500_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use', 'global warming potential (GWP500)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use, including SLCFs', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use, including SLCFs', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021', 'climate change: land use, including SLCFs', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_REMOVALS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: removals from direct land use change', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2)', 'global temperature change...
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP50_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2)', 'global temperature change...
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2)', 'global warming potential (GWP100)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP20_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2)', 'global warming potential (GWP20)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP500_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2)', 'global warming potential (GWP500)')"
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021', 'climate change: total (excl. biogenic CO2, incl. SLCFs)', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_EMISSIONS_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2)', 'climate change: biogenic emissions (incl. CO2)', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2)', 'climate change: biogenic (incl. CO2)', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_REMOVALS_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2)', 'climate change: biogenic removals (incl. CO2)', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_TOTAL_INCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2)', 'climate change: total (incl. biogenic CO2)', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_TOTAL_INCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2)', 'climate change: total (incl. biogenic CO2, incl. SLCFs)',...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_EMISSIONS_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2) no LT', 'climate change: biogenic emissions (incl. CO2) no...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2) no LT', 'climate change: biogenic (incl. CO2) no LT', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_REMOVALS_INCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2) no LT', 'climate change: biogenic removals (incl. CO2) no LT',...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_TOTAL_INCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2) no LT', 'climate change: total (incl. biogenic CO2) no LT',...
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_TOTAL_INCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 (incl. biogenic CO2) no LT', 'climate change: total (incl. biogenic CO2, incl....
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_EXCL_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic (excl. CO2) no LT', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_EXCL_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic (excl. CO2, incl. SLCFs) no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GTP50_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic no LT', 'global warming potential (GWP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic no LT', 'global warming potential (GWP20) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP500_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic no LT', 'global warming potential (GWP500) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic, including SLCFs no LT', 'global temperature...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic, including SLCFs no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: biogenic, including SLCFs no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: direct land use change no LT', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_DIRECT_LU_CHANGE_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: direct land use change (incl. SLCFs) no LT', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_EMISSIONS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: emissions from direct land use change no LT', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_EMISSIONS_EXCL_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: fossil emissions (excl. aircraft emissions) no LT',...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: fossil (excl. biogenic CO2, incl. SLCFs) no LT', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GTP50_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP100
+      :value: "('IPCC 2021 no LT', 'climate change: fossil no LT', 'global warming potential (GWP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil no LT', 'global warming potential (GWP20) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP500_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil no LT', 'global warming potential (GWP500) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil, including SLCFs no LT', 'global temperature change...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil, including SLCFs no LT', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: fossil, including SLCFs no LT', 'global warming potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change no LT', 'global temperature change potential (GTP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GTP50_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change no LT', 'global temperature change potential (GTP50) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change no LT', 'global warming potential (GWP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change no LT', 'global warming potential (GWP20) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP500_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change no LT', 'global warming potential (GWP500) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: including SLCFs no LT', 'global temperature change...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: including SLCFs no LT', 'global warming potential (GWP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: including SLCFs no LT', 'global warming potential (GWP20) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GTP50_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use no LT', 'global temperature change potential...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use no LT', 'global warming potential (GWP100) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use no LT', 'global warming potential (GWP20) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP500_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use no LT', 'global warming potential (GWP500) no LT')"
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GTP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use, including SLCFs no LT', 'global temperature...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GWP100_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use, including SLCFs no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GWP20_EI310_INF
+      :value: "('IPCC 2021 no LT', 'climate change: land use, including SLCFs no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_REMOVALS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: removals from direct land use change no LT', 'global...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2) no LT', 'global temperature...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP50_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2) no LT', 'global temperature...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2) no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP20_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2) no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP500_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2) no LT', 'global warming...
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: "('IPCC 2021 no LT', 'climate change: total (excl. biogenic CO2, incl. SLCFs) no LT', 'global...
+
+
+
+.. py:class:: MethodShortName
+
+   Bases: :py:obj:`str`, :py:obj:`aenum.Enum`
+
+
+   Short version of impact methods supported by Brightway, to ease readability of
+   figures.
+   So far, only EF v3.0 and EF v3.1 impact methods are supported.
+
+   Initialize self.  See help(type(self)) for accurate signature.
+
+
+   .. py:method:: to_full_name() -> MethodFullName
+
+      Convert a short impact name to its full version (as specified in Brightway).
+      :return: full name version of short impact name.
+
+
+
+   .. py:attribute:: EFV31_ACIDIFICATION
+      :value: 'Acidification (AE)'
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE
+      :value: 'Climate change (GWP100)'
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_BIOGENIC
+      :value: 'Climate change: biogenic (GWP100)'
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_FOSSIL
+      :value: 'Climate change: fossil (GWP100)'
+
+
+
+   .. py:attribute:: EFV31_CLIMATE_CHANGE_LAND_USE
+      :value: 'Climate change: land use/land use change (GWP100)'
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER
+      :value: 'Ecotoxicity: freshwater (CTUe)'
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER_INORGANICS
+      :value: 'Ecotoxicity: freshwater, inorganics (CTUe)'
+
+
+
+   .. py:attribute:: EFV31_ECOTOXICITY_FRESHWATER_ORGANICS
+      :value: 'Ecotoxicity: freshwater, organics (CTUe)'
+
+
+
+   .. py:attribute:: EFV31_ENERGY_RESOURCES
+      :value: 'Energy use, energy carriers (MJ)'
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_FRESHWATER
+      :value: 'Eutrophication: freshwater (kgPeq)'
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_MARINE
+      :value: 'Eutrophication: marine (N)'
+
+
+
+   .. py:attribute:: EFV31_EUTROPHICATION_TERRESTRIAL
+      :value: 'Eutrophication: terrestrial (AE)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC
+      :value: 'Human toxicity: carcinogenic (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC_INORGANICS
+      :value: 'Human toxicity: carcinogenic, inorganics (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_CARCINOGENIC_ORGANICS
+      :value: 'Human toxicity: carcinogenic, organics (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC
+      :value: 'Human toxicity: non-carcinogenic (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC_INORGANICS
+      :value: 'Human toxicity: non-carcinogenic, inorganics (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_HUMAN_TOXICITY_NON_CARCINOGENIC_ORGANICS
+      :value: 'Human toxicity: non-carcinogenic, organics (CTUh)'
+
+
+
+   .. py:attribute:: EFV31_IONISING_RADIATION
+      :value: 'Ionising radiation: human health (kBqU235)'
+
+
+
+   .. py:attribute:: EFV31_LAND_USE
+      :value: 'Land use (soil quality index)'
+
+
+
+   .. py:attribute:: EFV31_MATERIAL_RESOURCES
+      :value: 'Resource use, metals and minerals (kgSbeq)'
+
+
+
+   .. py:attribute:: EFV31_OZONE_DEPLETION
+      :value: 'Ozone depletion (ODP)'
+
+
+
+   .. py:attribute:: EFV31_PARTICULATE_MATTER_FORMATION
+      :value: 'Particulate matter formation: impact on human health (disease incidences)'
+
+
+
+   .. py:attribute:: EFV31_PHOTOCHEMICAL_OZONE_FORMATION
+      :value: 'Photochemical ozone formation (kgNMVOCeq)'
+
+
+
+   .. py:attribute:: EFV31_WATER_USE
+      :value: 'Depr.-weighted water cons. (kg world eq. deprived)'
+
+
+
+   .. py:attribute:: EFV3_ACIDIFICATION
+      :value: 'Acidification (AE)'
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE
+      :value: 'Climate change (GWP100)'
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_BIOGENIC
+      :value: 'Climate change: biogenic (GWP100)'
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_FOSSIL
+      :value: 'Climate change: fossil (GWP100)'
+
+
+
+   .. py:attribute:: EFV3_CLIMATE_CHANGE_LAND_USE
+      :value: 'Climate change: land use/land use change (GWP100)'
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER
+      :value: 'Ecotoxicity: freshwater (CTUe)'
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_INORGANICS
+      :value: 'Ecotoxicity: freshwater, inorganics (CTUe)'
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_METALS
+      :value: 'Ecotoxicity: freshwater, metals (CTUe)'
+
+
+
+   .. py:attribute:: EFV3_ECOTOXICITY_FRESHWATER_ORGANICS
+      :value: 'Ecotoxicity: freshwater, organics (CTUe)'
+
+
+
+   .. py:attribute:: EFV3_ENERGY_RESOURCES
+      :value: 'Energy use, energy carriers (MJ)'
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_FRESHWATER
+      :value: 'Eutrophication: freshwater (kgPeq)'
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_MARINE
+      :value: 'Eutrophication: marine (N)'
+
+
+
+   .. py:attribute:: EFV3_EUTROPHICATION_TERRESTRIAL
+      :value: 'Eutrophication: terrestrial (AE)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC
+      :value: 'Human toxicity: carcinogenic (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_INORGANICS
+      :value: 'Human toxicity: carcinogenic, inorganics (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_METALS
+      :value: 'Human toxicity: carcinogenic, metals (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_CARCINOGENIC_ORGANICS
+      :value: 'Human toxicity: carcinogenic, organics (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC
+      :value: 'Human toxicity: non-carcinogenic (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_INORGANICS
+      :value: 'Human toxicity: non-carcinogenic, inorganics (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_METALS
+      :value: 'Human toxicity: non-carcinogenic, metals (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_HUMAN_TOXICITY_NON_CARCINOGENIC_ORGANICS
+      :value: 'Human toxicity: non-carcinogenic, organics (CTUh)'
+
+
+
+   .. py:attribute:: EFV3_IONISING_RADIATION
+      :value: 'Ionising radiation: human health (kBqU235)'
+
+
+
+   .. py:attribute:: EFV3_LAND_USE
+      :value: 'Land use (soil quality index)'
+
+
+
+   .. py:attribute:: EFV3_MATERIAL_RESOURCES
+      :value: 'Resource use, metals and minerals (kgSbeq)'
+
+
+
+   .. py:attribute:: EFV3_OZONE_DEPLETION
+      :value: 'Ozone depletion (ODP)'
+
+
+
+   .. py:attribute:: EFV3_PARTICULATE_MATTER_FORMATION
+      :value: 'Particulate matter formation: impact on human health (disease incidences)'
+
+
+
+   .. py:attribute:: EFV3_PHOTOCHEMICAL_OZONE_FORMATION
+      :value: 'Photochemical ozone formation (kgNMVOCeq)'
+
+
+
+   .. py:attribute:: EFV3_WATER_USE
+      :value: 'Depr.-weighted water cons. (kg world eq. deprived)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: 'Climate change: aircraft emissions (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_EXCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (excl. CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_EXCL_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (excl. CO2, incl. SLCFs) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GTP100_EI310_INF
+      :value: 'Climate change: biogenic (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GTP50_EI310_INF
+      :value: 'Climate change: biogenic (GTP50)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP100_EI310_INF
+      :value: 'Climate change: biogenic (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP20_EI310_INF
+      :value: 'Climate change: biogenic (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_GWP500_EI310_INF
+      :value: 'Climate change: biogenic (GWP500)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_BIOGENIC_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: direct land use change (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_DIRECT_LU_CHANGE_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: direct land use change (incl. SLCFs) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_EMISSIONS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: emissions from direct land use change (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_EMISSIONS_EXCL_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: 'Climate change: fossil emissions (excl. aircraft emissions) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: fossil (excl. biogenic CO2, incl. SLCFs) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GTP100_EI310_INF
+      :value: 'Climate change: fossil (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GTP50_EI310_INF
+      :value: 'Climate change: fossil (GTP50)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP100
+      :value: 'Climate change: fossil (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP20_EI310_INF
+      :value: 'Climate change: fossil (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_GWP500_EI310_INF
+      :value: 'Climate change: fossil (GWP500)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_FOSSIL_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_GTP100_EI310_INF
+      :value: 'Climate change (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_GTP50_EI310_INF
+      :value: 'Climate change (GTP50)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP100_EI310_INF
+      :value: 'Climate change (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP20_EI310_INF
+      :value: 'Climate change (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_GWP500_EI310_INF
+      :value: 'Climate change (GWP500)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: including SLCFs (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: including SLCFs (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: including SLCFs (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GTP100_EI310_INF
+      :value: 'Climate change: land use (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GTP50_EI310_INF
+      :value: 'Climate change: land use (GTP50)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP100_EI310_INF
+      :value: 'Climate change: land use (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP20_EI310_INF
+      :value: 'Climate change: land use (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_GWP500_EI310_INF
+      :value: 'Climate change: land use (GWP500)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_LU_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_REMOVALS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: removals from direct land use change (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GTP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP50_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GTP50)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP20_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP20)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP500_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP500)'
+
+
+
+   .. py:attribute:: IPCC2021_CC_TOTAL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2, incl. SLCFs) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_EMISSIONS_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic emissions (incl. CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (incl. CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_BIOGENIC_REMOVALS_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic removals (incl. CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_TOTAL_INCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: total (incl. biogenic CO2) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_CC_TOTAL_INCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: total (incl. biogenic CO2, incl. SLCFs) (GWP100)'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_EMISSIONS_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic emissions (incl. CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (incl. CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_BIOGENIC_REMOVALS_INCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic removals (incl. CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_TOTAL_INCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: total (incl. biogenic CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_INCL_BIOGENIC_CO2_NO_LT_CC_TOTAL_INCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: total (incl. biogenic CO2, incl. SLCFs) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_EXCL_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (excl. CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_EXCL_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: biogenic (excl. CO2, incl. SLCFs) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GTP100_EI310_INF
+      :value: 'Climate change: biogenic (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GTP50_EI310_INF
+      :value: 'Climate change: biogenic (GTP50) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP100_EI310_INF
+      :value: 'Climate change: biogenic (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP20_EI310_INF
+      :value: 'Climate change: biogenic (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_GWP500_EI310_INF
+      :value: 'Climate change: biogenic (GWP500) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_BIOGENIC_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: biogenic, including SLCFs (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: direct land use change (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_DIRECT_LU_CHANGE_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: direct land use change (incl. SLCFs) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_EMISSIONS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: emissions from direct land use change (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_EMISSIONS_EXCL_AIRCRAFT_EMISSIONS_GWP100_EI311_SUP
+      :value: 'Climate change: fossil emissions (excl. aircraft emissions) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: fossil (excl. biogenic CO2, incl. SLCFs) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GTP100_EI310_INF
+      :value: 'Climate change: fossil (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GTP50_EI310_INF
+      :value: 'Climate change: fossil (GTP50) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP100
+      :value: 'Climate change: fossil (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP20_EI310_INF
+      :value: 'Climate change: fossil (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_GWP500_EI310_INF
+      :value: 'Climate change: fossil (GWP500) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_FOSSIL_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: fossil, including SLCFs (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GTP100_EI310_INF
+      :value: 'Climate change (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GTP50_EI310_INF
+      :value: 'Climate change (GTP50) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP100_EI310_INF
+      :value: 'Climate change (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP20_EI310_INF
+      :value: 'Climate change (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_GWP500_EI310_INF
+      :value: 'Climate change (GWP500) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: including SLCFs (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: including SLCFs (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: including SLCFs (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GTP100_EI310_INF
+      :value: 'Climate change: land use (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GTP50_EI310_INF
+      :value: 'Climate change: land use (GTP50) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP100_EI310_INF
+      :value: 'Climate change: land use (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP20_EI310_INF
+      :value: 'Climate change: land use (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_GWP500_EI310_INF
+      :value: 'Climate change: land use (GWP500) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GTP100_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GWP100_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_LU_INCL_SLCFS_GWP20_EI310_INF
+      :value: 'Climate change: land use, including SLCFs (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_REMOVALS_FROM_DIRECT_LU_CHANGE_GWP100_EI311_SUP
+      :value: 'Climate change: removals from direct land use change (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GTP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GTP50_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GTP50) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP100) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP20_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP20) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_GWP500_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2) (GWP500) no LT'
+
+
+
+   .. py:attribute:: IPCC2021_NO_LT_CC_TOTAL_EXCL_BIOGENIC_CO2_INCL_SLCFS_GWP100_EI311_SUP
+      :value: 'Climate change: total (excl. biogenic CO2, incl. SLCFs) (GWP100) no LT'
+
+
+
+.. py:class:: MethodUniqueScore
+
+   Bases: :py:obj:`str`, :py:obj:`aenum.Enum`
+
+
+   PEF methods to apply normalisation and weighting to scores.
+
+   Initialize self.  See help(type(self)) for accurate signature.
+
+
+   .. py:method:: path_to_norm() -> str
+
+
+   .. py:method:: path_to_weight() -> str
+
+
+   .. py:attribute:: EF30
+      :value: 'apparun/resources/pef30/'
+
+
+
+   .. py:attribute:: EF31
+      :value: 'apparun/resources/pef31/'
+
+
+
