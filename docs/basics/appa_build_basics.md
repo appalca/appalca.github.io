@@ -89,7 +89,7 @@ databases: #(3)!
 
 1. This name is used by Brightway to initialize the environment. The location of the environment is specified by the `BRIGHTWAY_DIR` environment variable.
 2. If True, Appa Build will delete and reinstall EcoInvent, the biosphere flows, the LCIA methods and the impact factors. Unless you encounter errors on those data, you should probably set it to False.
-3. Databases to import. At the moment this is quite static as you need one foreground database and optionally one EcoInvent database.
+3. Databases to import. At the moment this is quite static as you need one foreground database and optionally one EcoInvent or BAFU database.
 4. Background databases are databases that cannot contain parameters. Only EcoInvent has been tested so far.
 5. Desired version of EcoInvent.
 6. Desired system model of EcoInvent.
@@ -98,7 +98,7 @@ databases: #(3)!
 9. Folder containing yaml/json datasets. Note that when Appa Build is run to build an impact model, only the datasets needed for the FU will be imported.
 
 :::{attention}
-If you use EcoInvent, you must additionally export the `BW_USER` and `BW_PASS` variable environments with your EcoInvent credentials so that Brightway can connect to the EcoInvent API.
+If you use EcoInvent, you must additionally export the `BW_USER` and `BW_PASS` environment variables with your EcoInvent credentials so that Brightway can connect to the EcoInvent API.
 :::
 
 ## LCA configuration
@@ -195,11 +195,48 @@ model:
 
 ## Background databases
 
-Background databases are databases than cannot be parameterized.
+Background databases are databases than cannot be parameterized. For the moment, EcoInvent and BAFU are supported.
+
+### EcoInvent
+To use EcoInvent, you'll need to have a valid license and export the `BW_USER` and `BW_PASS` environment variables with your EcoInvent credentials so that Brightway can connect to the EcoInvent API.
+You then need to make sure that your Appa LCA configuration file includes:
+
+:::{code-block} yaml
+:caption: EcoInvent configuration
+:lineno-start: 1
+databases:
+  ecoinvent:
+    version: "3.11" #(1)!
+    system_model: "cutoff" #(2)!
+:::
+
+1. Desired version of EcoInvent.
+2. Desired system model of EcoInvent.
+
+### BAFU
+Thanks to the work done in the [Brightcon 2026 hackathon](https://github.com/Depart-de-Sentier/brightcon-2026-material/tree/main/hackathon/lca-lineage), the BAFU database can be used in Brightway.
+As the user must accept BAFU's terms and conditions on the nexus platform before using it, the ready to use database cannot be provided directly.
+Therefore, it is required to follow the steps 1 to 4 on this [README](https://github.com/Depart-de-Sentier/brightcon-2026-material/tree/main/hackathon/lca-lineage) in order to produce EcoSpold2 datasets ready to be imported in Brightway.
+
+Then, you can use these files in Appa Build by making sure that your Appa LCA configuration file includes:
+
+:::{code-block} yaml
+:caption: BAFU configuration
+:lineno-start: 1
+databases:
+  bafu:
+    name: "bafu_2026" #(1)!
+    ecospold2_datasets_path: "ROOT_DIR/data/processed/ecospold2-biosphere310/datasets" #(2)!
+:::
+
+1. Name given to the BAFU database. This name will be used in foreground datasets' exchanges.
+2. Path to the directory containing the Brightway compliant EcoSplold2 datasets. If you followed the README instructions of the Brightcon 2026 hackathon, they should be placed there (replace ROOT_DIR by the path to the dir where you ran the scripts).
+
+This has been tested with BAFU:2026 version 1. Note that you cannot have a project with both EcoInvent and BAFU. If your Appa LCA configuration file includes both, only EcoInvent will be used.
 
 ## Let's build an impact model!
 
-Once you have created your datasets, your configuration files, and made sure you have downloaded EcoInvent to the correct location, you are ready to build your model using the command:
+Once you have created your datasets and your configuration files, you are ready to build your model using the command:
 
 ```
 appabuild lca build PATH_TO_APPALCA_CONF PATH_TO_LCA_CONF
